@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FitAI</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="fitness_title">Fitness Stats</string>
+    <string name="diet_title">Meal Planner</string>
+    <string name="profile_title">Profile</string>
+    <string name="health_connect_rational">FitAI needs access to your health data to provide personalized insights and meal plans.</string>
+</resources>
